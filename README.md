@@ -50,7 +50,9 @@ This pdf provides a rubric for individuals to successfully complete the case stu
 # Instructions for Replication
 ## Step 1: Understand the Project
 **1. Read the Hook:** Start by reading the Hook Document.pdf to understand the problem and scenario of the case study
+
 **2. Read the References:** Go through the supplemental materials folder to read up on contextual and technical references to build the key knowledge needed to conduct the study
+
 **3. Review the Rubric:** Thoroughly read the SpotCheck Rubric.pdf to know what is expected to complete a successful case study
 
 ## Step 2: Prepare the Data
