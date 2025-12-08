@@ -6,6 +6,7 @@ This case study is a hands-on project to apply foundational Data Science and Mac
 
 
 # Repository Structure
+```markdown
 DS4002-CS3/
 ├── Data/
 │ ├── Coccinella_novemnotata.zip
@@ -25,6 +26,7 @@ DS4002-CS3/
 ├── Hook Document.pdf
 ├── README.md
 └── SpotCheck Rubric.pdf
+```
 
 ### Data/ 
 This is where all the image datasets are stored for both species 
@@ -32,7 +34,7 @@ This is where all the image datasets are stored for both species
 ### Scripts/
 This folder holds all the code used to run the data science pipeline
 
-### Supplemental Materials/
+### Supplemental Materials/References/
 This folder contains all the necessary documents to understand the context and technical information behind replicating this case study
 
 ### Hook Document.pdf
@@ -47,12 +49,12 @@ This pdf provides a rubric for individuals to successfully complete the case stu
 
 # Instructions for Replication
 ## Step 1: Understand the Project
-1. Read the Hook: Start by reading the Hook Document.pdf to understand the problem and scenario of the case study
-2. Read the References: Go through the supplemental materials folder to read up on contextual and technical references to build the key knowledge needed to conduct the study
-3. Review the Rubric: Thoroughly read the SpotCheck Rubric.pdf to know what is expected to complete a successful case study
+**1. Read the Hook:** Start by reading the Hook Document.pdf to understand the problem and scenario of the case study
+**2. Read the References:** Go through the supplemental materials folder to read up on contextual and technical references to build the key knowledge needed to conduct the study
+**3. Review the Rubric:** Thoroughly read the SpotCheck Rubric.pdf to know what is expected to complete a successful case study
 
 ## Step 2: Prepare the Data
-1. Download Datasets: Download the Coccinella_novemnotata.zip and Harmonia_axyridis.zip files prior to opening the Scripts folder
+**1. Download Datasets:** Download the Coccinella_novemnotata.zip and Harmonia_axyridis.zip files prior to opening the Scripts folder
 
 ## Step 3: Run the Code
-1. Run the Code: In the Scripts folder, after uploading the zip dataset files to the Google Colab session, run the code blocks in the SpotCheck_code.ipynb file to create and evaluate the model. 
+**1. Run the Code:** In the Scripts folder, after uploading the zip dataset files to the Google Colab session, run the code blocks in the SpotCheck_code.ipynb file to create and evaluate the model. 
